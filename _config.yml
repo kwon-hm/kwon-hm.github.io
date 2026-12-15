@@ -2,9 +2,6 @@
 repository: kwon-hm/kwon-hm.github.io
 favicon: images/favicon.ico
 
-# Content configuration version
-version: 2
-
 # Personal info
 name: 권혁민
 title: 서버 백엔드 엔지니어
@@ -49,7 +46,6 @@ darkmode: false
 # Using more than one of these may cause issues with reporting
 # gtm: "GTM-0000000"
 # gtag: "UA-00000000-0"
-# google_analytics: "UA-00000000-0"
 
 # About Section
 # about_title: About Me (Use this to override about section title)
