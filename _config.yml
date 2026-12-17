@@ -255,3 +255,13 @@ sass:
 
 plugins:
   - jekyll-seo-tag
+
+# Setting exclude replaces Jekyll 3's default list, so Gemfile and vendor/ must stay here
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - vendor/
+  - README.md
+  - LICENSE
+  - modern-resume-theme.gemspec
+  - lib/
