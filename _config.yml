@@ -247,7 +247,9 @@ footer_show_references: true
 # references_title: Nice to meet you (Override references text)
 
 # Build settings
-remote_theme: sproogen/resume-theme
+# All layouts, includes and styles live in this repository.
+# null stops GitHub Pages from applying its default theme (jekyll-theme-primer).
+theme: null
 
 sass:
   sass_dir: _sass

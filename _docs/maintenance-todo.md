@@ -10,7 +10,7 @@
 | 2 | 쓰지 않는 gem 3개 제거 | 보안 | 높음 | 10 | 완료 |
 | 3 | 원본 테마에서 남은 파일 삭제 | 유지보수 | 높음 | 20 | 완료 |
 | 4 | 배포 대상에서 불필요한 파일 제외 | 보안 | 높음 | 10 | 완료 |
-| 5 | remote_theme 설정 제거 | 유지보수 | 보통 | 10 | 대기 |
+| 5 | remote_theme 설정 제거 | 유지보수 | 보통 | 10 | 완료 |
 | 6 | Ruby 버전 표기와 .gitignore 정리 | 유지보수 | 보통 | 10 | 대기 |
 | 7 | 외부 CSS를 SRI와 함께 불러오기 | 보안 | 보통 | 30 | 대기 |
 | 8 | 외부 링크에 noopener 추가 | 보안 | 낮음 | 15 | 대기 |
@@ -96,7 +96,7 @@ exclude:
 
 **문제:** `_config.yml`의 `remote_theme: sproogen/resume-theme`는 빌드할 때 원격 테마 저장소를 받아 옵니다. 그런데 레이아웃, include, sass 파일이 모두 이 저장소 안에 있어서 원격 테마의 같은 파일을 덮어쓰므로, 받아 온 테마는 쓰이지 않습니다. 이 원격 저장소는 이름이 [sproogen/modern-resume-theme](https://github.com/sproogen/modern-resume-theme)로 바뀌어 리다이렉트로만 연결되고, 마지막 push는 2024년 6월 15일입니다.
 
-**수정:** `remote_theme` 줄을 지웁니다.
+**수정:** `remote_theme` 줄을 `theme: null`로 바꿉니다. 줄만 지우면 GitHub Pages가 `theme`이 없는 사이트에 기본 테마 `jekyll-theme-primer`를 적용하므로, 결과물에 쓰이지 않는 `assets/css/style.css`가 추가됩니다. `theme: null`은 GitHub Pages가 기본 테마를 끄는 값으로 정해 둔 설정입니다([pages-gem의 configuration.rb](https://github.com/github/pages-gem/blob/master/lib/github-pages/configuration.rb)).
 
 **확인:** 로컬 빌드는 jekyll-remote-theme 플러그인을 쓰지 않아서 이 설정을 이미 무시하므로, 로컬에서는 차이를 확인할 수 없습니다. push한 뒤 배포된 사이트의 레이아웃과 아이콘이 그대로인지 확인합니다.
 
