@@ -7,15 +7,16 @@
 #### 1. Ruby 설치
 
 ```bash
-# rbenv를 사용하여 Ruby 3.2.2 설치
-rbenv install 3.2.2
-rbenv local 3.2.2
+# rbenv를 사용하여 Ruby 3.3.1 설치
+rbenv install 3.3.1
+rbenv local 3.3.1
 ```
 
 #### 2. 의존성 설치
 
 ```bash
 gem install bundler
+bundle config set --local path vendor/bundle
 bundle install
 ```
 
