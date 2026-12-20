@@ -12,7 +12,6 @@ vendor/cache/
 *.rbc
 
 # Ruby 버전 관리
-.ruby-version
 .ruby-gemset
 
 # OS 관련 파일
