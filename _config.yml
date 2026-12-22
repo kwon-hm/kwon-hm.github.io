@@ -12,7 +12,7 @@ email: qmh0363@gmail.com
 # website: https://kwon-hm.github.io
 # website_title: Web (Website title override)
 
-# Dark Mode (true/false/never)
+# Dark Mode (true: 항상 다크 모드 / false: 운영체제 설정을 따름 / never: 항상 라이트 모드)
 darkmode: false
 
 # Social links
