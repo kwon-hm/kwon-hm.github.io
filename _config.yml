@@ -16,9 +16,7 @@ email: qmh0363@gmail.com
 darkmode: false
 
 # Social links
-# twitter_username: jekyllrb
-
-# github_username:  kwon-hm
+github_username: kwon-hm
 
 # stackoverflow_username: "12510445"
 # dribbble_username: jekyll
@@ -153,14 +151,14 @@ content:
             - NodeJs, Express, Graphql, MariaDB, MsSql <br><br>
 
           인터패스 IPERP Backend 개발 <br>
-          ##### <mark>인터패스</mark>: 버스 단말기 AS를 위한 ERP 시스템 개발 <br><br>
+          ##### <mark>인터패스</mark>: 버스 단말기 AS를 위한 ERP 시스템 개발 <br>
             - 운영 안정성 확보: 단말기 장애/수리 내역, 차량 배차 관리 등 핵심 기능의 안정적 운영 보장
             - 업무 효율 향상: 관리자, 운수사, 사용자 모두가 앱과 웹을 통해 실시간으로 업무를 처리할 수 있도록 지원. 업무 리드타임 단축
             - 비즈니스 기여: 운수사 단말기, 차량 관리 효율화로, 현업 운영 비용 절감과 서비스 신뢰성 강화
             - NodeJs, Express, Graphql, MariaDB <br><br>
 
           LFTM 솔루션 <br>
-          ##### <mark>LFTM</mark>: Large File Transfer Managament <br>
+          ##### <mark>LFTM</mark>: Large File Transfer Management <br>
             - 대용량 파일 처리 효율화: 수 GB~수십 GB 단위 파일 전송 안정화. 사용자 업무 처리 속도 개선
             - 전송 실패율 감소: 자동 복구/재전송 기능으로 파일 전송 실패율을 크게 줄임
             - 보안성 강화: 데이터 암호화, 권한 관리 적용. 기업 환경에 적합한 안전한 전송 체계 확립
@@ -172,7 +170,7 @@ content:
         sub_title: 웹 개발자
         caption: 2018.12 ~ 2020.01
         description: |
-          -	코인링크 회사분리 후 운영 및 개발
+          - 코인링크 회사분리 후 운영 및 개발
 
       - layout: left
         title: 코인링크
