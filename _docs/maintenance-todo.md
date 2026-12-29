@@ -9,7 +9,7 @@
 | 1 | Bootstrap 3 최신 버전으로 올리기 | 보안 | 높음 | 30 | 대기 |
 | 2 | Font Awesome 최신 버전으로 올리기 | 유지보수 | 높음 | 20 | 대기 |
 | 3 | Content-Security-Policy 헤더 추가 | 보안 | 높음 | 30 | 대기 |
-| 4 | Gemfile 불필요한 빈 줄 정리 | 가독성 | 낮음 | 5 | 대기 |
+| 4 | Gemfile 불필요한 빈 줄 정리 | 가독성 | 낮음 | 5 | 완료 |
 | 5 | html-proofer를 CI에서 실행하도록 GitHub Actions 추가 | 유지보수 | 보통 | 30 | 대기 |
 | 6 | Google Fonts를 self-hosted로 교체 | 보안 | 보통 | 60 | 대기 |
 | 7 | 프로필 이미지 WebP 변환 | 성능 | 낮음 | 10 | 대기 |
